@@ -3,33 +3,23 @@
 ![Adidas Dashboard](adidas.png)
 
 ## 📌 Project Overview
-Adidas US sales data-va Power BI la analyse panni, sales, profit, mari region-wise performance-a theriyura maadhiri create panna interactive dashboard.
-
-## 📊 Key Metrics (KPIs)
-- Total Sales: $900M
-- Units Sold: 2M
-- Price per Unit: $45
-- Operating Profit: $332M
-- Operating Margin: 42%
-
-## 📈 Dashboard Insights
-- Total Sales by Month: Sales trend month-by-month increase aagirukku
-- Total Sales by Region: South & West region la adhigam sales
-- Total Sales by Product: Men's Street Footwear dhaan top seller
-- Total Sales by State: Map la state-wise sales distribution
-- Retailer by Total Sales: Retailer-wise performance comparison
+This project analyzes Adidas sales data using Power BI to understand sales, profit, and region-wise performance. The dashboard provides a clear view of overall business performance and helps in decision-making.
 
 ## 🛠️ Tools Used
-- Power BI Desktop
-- DAX Measures (Total Sales, Operating Profit, Margin %)
-- Power Query - Data Cleaning
-- Excel (Raw Data)
+- Power BI
+- DAX
+- Power Query
+- Excel
 
-## 📁 Files in this Repo
-- adidas-sales-dashboard.pbix - Power BI File
+## 📊 Key Insights
+- Total Sales and Profit by Region
+- Top Selling Products
+- Monthly Sales Trend
+- Sales by Retailer and Sales Method
+
+## 📁 Files in this Repository
+- adidas-dashboard.pbix - Power BI File
 - adidas-dashboard.jpg - Dashboard Screenshot
 
-## 🎯 What I Learned
-- KPI Cards & Slicers use panna
-- Map visual & Treemap create panna
-- DAX la Profit Margin calculate panna
+## 🎯 Goal
+To visualize Adidas sales performance and identify growth opportunities across regions, products, and retailers.
