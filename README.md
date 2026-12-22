@@ -1,6 +1,6 @@
 # Adidas Sales Analysis - Power BI Dashboard
 
-![Adidas Dashboard](adidas-sales-dashboard.png)
+![Adidas Dashboard](adidas.png)
 
 ## 📌 Project Overview
 Adidas US sales data-va Power BI la analyse panni, sales, profit, mari region-wise performance-a theriyura maadhiri create panna interactive dashboard.
